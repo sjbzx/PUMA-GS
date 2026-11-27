@@ -14,6 +14,8 @@ The PUMA-GS implementation will be published in this repository. The currently a
 
 The dataset contains **248 underwater scene images across six scenes**.
 
+**Scenes with color charts:** Coral Pinnacle, Folded Coral, Low Reef, and Pale Coral.
+
 | Scene | Images | Format | Resolution (width × height) |
 | --- | ---: | --- | --- |
 | Coral Outcrop | 53 | JPEG | 931 × 525 |

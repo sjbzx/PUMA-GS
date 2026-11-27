@@ -14,6 +14,8 @@ PUMA-GS 的实现代码后续将在本仓库中发布。目前已提供 HuiZhou_
 
 该水下场景图像数据集包含 **6 个场景、248 张图片**。
 
+**带色卡的场景：Coral Pinnacle、Folded Coral、Low Reef、Pale Coral。**
+
 | 场景 | 图片数量 | 格式 | 分辨率（宽 × 高） |
 | --- | ---: | --- | --- |
 | Coral Outcrop | 53 | JPEG | 931 × 525 |
