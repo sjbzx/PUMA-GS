@@ -1,0 +1,11 @@
+# Publish only the explicitly listed documentation and dataset metadata.
+*
+!/.gitignore
+!/README.md
+!/README.zh-CN.md
+!/LICENSE
+!/metadata/
+/metadata/*
+!/metadata/file_manifest.csv
+!/metadata/SHA256SUMS.images.txt
+!/metadata/scene_summary.json

@@ -1,0 +1,116 @@
+{
+  "dataset": "HuiZhou_UW_dataset",
+  "total_images": 248,
+  "total_bytes": 3601693440,
+  "scene_count": 6,
+  "scenes": [
+    {
+      "scene": "Coral Outcrop",
+      "image_count": 53,
+      "total_bytes": 10611673,
+      "formats": {
+        "JPEG": 53
+      },
+      "resolutions": [
+        {
+          "width": 931,
+          "height": 525,
+          "image_count": 53
+        }
+      ],
+      "archive": "HuiZhou_UW_dataset_coral_outcrop.zip",
+      "archive_bytes": 10621717,
+      "archive_sha256": "65b6719941e4bc894f58339d8df5fcaafef847eaae181302d0b08a80c9cf84c3"
+    },
+    {
+      "scene": "Coral Pinnacle",
+      "image_count": 50,
+      "total_bytes": 1178553446,
+      "formats": {
+        "PNG": 50
+      },
+      "resolutions": [
+        {
+          "width": 3840,
+          "height": 2160,
+          "image_count": 50
+        }
+      ],
+      "archive": "HuiZhou_UW_dataset_coral_pinnacle.zip",
+      "archive_bytes": 1178562268,
+      "archive_sha256": "d6a1d3fecd60cde08a801ffba5e81dc4edba904aabbfb9424502407229cf3e28"
+    },
+    {
+      "scene": "Folded Coral",
+      "image_count": 26,
+      "total_bytes": 614933678,
+      "formats": {
+        "PNG": 26
+      },
+      "resolutions": [
+        {
+          "width": 3840,
+          "height": 2160,
+          "image_count": 26
+        }
+      ],
+      "archive": "HuiZhou_UW_dataset_folded_coral.zip",
+      "archive_bytes": 614938172,
+      "archive_sha256": "78093e2362300913ee1ab486c261fe89534aed5251e7fd9d0a1593b5484a2df4"
+    },
+    {
+      "scene": "Low Reef",
+      "image_count": 45,
+      "total_bytes": 1228300877,
+      "formats": {
+        "PNG": 45
+      },
+      "resolutions": [
+        {
+          "width": 3840,
+          "height": 2160,
+          "image_count": 45
+        }
+      ],
+      "archive": "HuiZhou_UW_dataset_low_reef.zip",
+      "archive_bytes": 1228308279,
+      "archive_sha256": "20445077077f6999f84c517f3a90f64fb2b86f031634902c8ac70362267c2755"
+    },
+    {
+      "scene": "Pale Coral",
+      "image_count": 22,
+      "total_bytes": 558079739,
+      "formats": {
+        "PNG": 22
+      },
+      "resolutions": [
+        {
+          "width": 3840,
+          "height": 2160,
+          "image_count": 22
+        }
+      ],
+      "archive": "HuiZhou_UW_dataset_pale_coral.zip",
+      "archive_bytes": 558083457,
+      "archive_sha256": "27d74bf25716a5e3ae61a17881a7c87bda3704b1e069e970a142dd8f2d1b7813"
+    },
+    {
+      "scene": "Reef Rubble",
+      "image_count": 52,
+      "total_bytes": 11214027,
+      "formats": {
+        "JPEG": 52
+      },
+      "resolutions": [
+        {
+          "width": 942,
+          "height": 536,
+          "image_count": 52
+        }
+      ],
+      "archive": "HuiZhou_UW_dataset_reef_rubble.zip",
+      "archive_bytes": 11223721,
+      "archive_sha256": "34898806fa0a6e3382907e0e06d2eb7cd69d859a20d5039f87cbff50bbe33d84"
+    }
+  ]
+}
